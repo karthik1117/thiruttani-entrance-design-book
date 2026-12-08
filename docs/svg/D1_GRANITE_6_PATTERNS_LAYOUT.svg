@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 980" font-family="system-ui,-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+  <rect width="1440" height="980" fill="#F8F6F1"/>
+  <!-- Header -->
+  <rect x="0" y="0" width="1440" height="86" fill="#232220"/>
+  <text x="36" y="38" fill="#F1E8D6" font-size="22" font-weight="700">D1 — 2×3 ft (609.6 × 914.4 mm) BLACK-BORDERED GRANITE LAYING PATTERNS &amp; SITE MATH</text>
+  <text x="36" y="64" fill="#C9BCAA" font-size="13">THIRUTTANI RESIDENCE · V9_REAL_MODERN · ALL DIMENSIONS &amp; WASTE RATES ARE ESTIMATES — VERIFY ON SITE WITH TAPE &amp; WATER-TUBE LEVEL</text>
+  <rect x="1150" y="20" width="254" height="44" rx="6" fill="#3B3834" stroke="#B8A792" stroke-width="1"/>
+  <text x="1277" y="40" text-anchor="middle" fill="#F1E8D6" font-size="11" font-weight="700">PITCH: 609.6 × 914.4 mm (3:2)</text>
+  <text x="1277" y="55" text-anchor="middle" fill="#D5C8B6" font-size="10">70 mm Black Strip + 2×4 mm Joints</text>
+
+  <!-- Pattern Cards Grid: 3 cols x 2 rows -->
+  <!-- P01 CLASSIC BRICK -->
+  <g transform="translate(36,108)">
+    <rect width="436" height="330" rx="8" fill="#FFFFFF" stroke="#D7CFC4" stroke-width="1.5"/>
+    <rect width="436" height="34" rx="8" fill="#2B2A28"/>
+    <text x="16" y="22" fill="#F1E8D6" font-size="13" font-weight="700">P01 · CLASSIC BRICK (Half-Bond Running)</text>
+    <text x="420" y="22" text-anchor="end" fill="#9EE2B0" font-size="11" font-weight="700">#1 OUTSIDE</text>
+    <!-- Pattern Drawing (240x180) -->
+    <g transform="translate(24,48)">
+      <rect width="260" height="176" fill="#1F1F1F"/>
+      <!-- Row 1 -->
+      <rect x="8" y="8" width="76" height="48" fill="#C7C9CA"/><rect x="92" y="8" width="76" height="48" fill="#C7C9CA"/><rect x="176" y="8" width="76" height="48" fill="#C7C9CA"/>
+      <!-- Row 2 staggered -->
+      <rect x="8" y="64" width="34" height="48" fill="#C7C9CA"/><rect x="50" y="64" width="76" height="48" fill="#C7C9CA"/><rect x="134" y="64" width="76" height="48" fill="#C7C9CA"/><rect x="218" y="64" width="34" height="48" fill="#C7C9CA"/>
+      <!-- Row 3 -->
+      <rect x="8" y="120" width="76" height="48" fill="#C7C9CA"/><rect x="92" y="120" width="76" height="48" fill="#C7C9CA"/><rect x="176" y="120" width="76" height="48" fill="#C7C9CA"/>
+      <text x="130" y="192" text-anchor="middle" fill="#4A453F" font-size="10">Long 914.4 mm pitch parallel to road (contour treads)</text>
+    </g>
+    <!-- Metrics -->
+    <g transform="translate(298,54)" font-size="11" fill="#2B2A28">
+      <text y="12" font-weight="700">Calibrated Waste Est.</text>
+      <text y="30" fill="#555">Outside: 7% G / 8% B</text>
+      <text y="46" fill="#555">Inside:  5% G / 6% B</text>
+      <text y="74" font-weight="700">Est. Outside (10×3 m)</text>
+      <text y="92" fill="#555">~52–56 grey slabs</text>
+      <text y="108" fill="#555">~82–88 rmt black strip</text>
+      <text y="136" font-weight="700">Best Use</text>
+      <text y="152" fill="#2A6F44">Sloped ramp &amp; continuity</text>
+    </g>
+    <text x="20" y="280" fill="#4A453F" font-size="11">• Straight cuts only at row ends; reusable offcuts; zero fragile acute corners.</text>
+    <text x="20" y="298" fill="#4A453F" font-size="11">• Cross black strips act as natural contour treads; clean grade-break termination.</text>
+    <text x="20" y="316" fill="#6D665E" font-size="10">Note: Calibrated faces ~531.6×836.4 mm (trimming uncut blanks adds ~20.25% pre-layout loss).</text>
+  </g>
+
+  <!-- P02 HERRINGBONE -->
+  <g transform="translate(502,108)">
+    <rect width="436" height="330" rx="8" fill="#FFFFFF" stroke="#D7CFC4" stroke-width="1.5"/>
+    <rect width="436" height="34" rx="8" fill="#2B2A28"/>
+    <text x="16" y="22" fill="#F1E8D6" font-size="13" font-weight="700">P02 · HERRINGBONE (Zigzag 45°)</text>
+    <text x="420" y="22" text-anchor="end" fill="#F5D08A" font-size="11" font-weight="700">#3 OUTSIDE ALT</text>
+    <g transform="translate(24,48)">
+      <rect width="260" height="176" fill="#1F1F1F"/>
+      <!-- Straight closure border around zigzag -->
+      <rect x="6" y="6" width="248" height="14" fill="#B5B8BA"/>
+      <rect x="6" y="156" width="248" height="14" fill="#B5B8BA"/>
+      <g clip-path="url(#hbClip)">
+        <defs><clipPath id="hbClip"><rect x="8" y="24" width="244" height="128"/></clipPath></defs>
+        <g transform="translate(130,88) rotate(-45)">
+          <rect x="-150" y="-90" width="74" height="46" fill="#C7C9CA"/><rect x="-70" y="-90" width="46" height="74" fill="#C7C9CA"/>
+          <rect x="-150" y="-38" width="46" height="74" fill="#C7C9CA"/><rect x="-98" y="-10" width="74" height="46" fill="#C7C9CA"/>
+          <rect x="-18" y="-90" width="74" height="46" fill="#C7C9CA"/><rect x="62" y="-90" width="46" height="74" fill="#C7C9CA"/>
+          <rect x="-18" y="-38" width="46" height="74" fill="#C7C9CA"/><rect x="34" y="-10" width="74" height="46" fill="#C7C9CA"/>
+          <rect x="-98" y="42" width="46" height="74" fill="#C7C9CA"/><rect x="-46" y="42" width="74" height="46" fill="#C7C9CA"/>
+          <rect x="34" y="42" width="46" height="74" fill="#C7C9CA"/><rect x="-150" y="42" width="46" height="74" fill="#C7C9CA"/>
+        </g>
+      </g>
+      <text x="130" y="192" text-anchor="middle" fill="#4A453F" font-size="10">Straight bedded closure bands required at drains</text>
+    </g>
+    <g transform="translate(298,54)" font-size="11" fill="#2B2A28">
+      <text y="12" font-weight="700">Calibrated Waste Est.</text>
+      <text y="30" fill="#555">Outside: 16% G / 18% B</text>
+      <text y="46" fill="#555">Inside:  12% G / 13% B</text>
+      <text y="74" font-weight="700">Est. Outside (10×3 m)</text>
+      <text y="92" fill="#555">~60–64 grey slabs</text>
+      <text y="108" fill="#555">~95–102 rmt black strip</text>
+      <text y="136" font-weight="700">Trade Caution</text>
+      <text y="152" fill="#9A5B13">Keep triangles off tyres</text>
+    </g>
+    <text x="20" y="280" fill="#4A453F" font-size="11">• Dramatic 3:2 interlocking zigzag; high triangular edge-cut labour along borders.</text>
+    <text x="20" y="298" fill="#4A453F" font-size="11">• Outside: MUST terminate into wide straight closure courses clear of turning tyres.</text>
+    <text x="20" y="316" fill="#6D665E" font-size="10">• Inside: Works well inside a bold square perimeter border reusing paired mirror cuts.</text>
+  </g>
+
+  <!-- P03 BASKET WEAVE -->
+  <g transform="translate(968,108)">
+    <rect width="436" height="330" rx="8" fill="#FFFFFF" stroke="#D7CFC4" stroke-width="1.5"/>
+    <rect width="436" height="34" rx="8" fill="#2B2A28"/>
+    <text x="16" y="22" fill="#F1E8D6" font-size="13" font-weight="700">P03 · BASKET WEAVE (6×6 ft Blocks)</text>
+    <text x="420" y="22" text-anchor="end" fill="#9EE2B0" font-size="11" font-weight="700">#2 INSIDE</text>
+    <g transform="translate(24,48)">
+      <rect width="260" height="176" fill="#1F1F1F"/>
+      <!-- Block 1 (top-left: horizontal 2x3) -->
+      <rect x="8" y="8" width="56" height="22" fill="#C7C9CA"/><rect x="70" y="8" width="56" height="22" fill="#C7C9CA"/>
+      <rect x="8" y="36" width="56" height="22" fill="#C7C9CA"/><rect x="70" y="36" width="56" height="22" fill="#C7C9CA"/>
+      <rect x="8" y="64" width="56" height="22" fill="#C7C9CA"/><rect x="70" y="64" width="56" height="22" fill="#C7C9CA"/>
+      <!-- Block 2 (top-right: vertical 3x2) -->
+      <rect x="134" y="8" width="34" height="36" fill="#C7C9CA"/><rect x="174" y="8" width="34" height="36" fill="#C7C9CA"/><rect x="214" y="8" width="38" height="36" fill="#C7C9CA"/>
+      <rect x="134" y="50" width="34" height="36" fill="#C7C9CA"/><rect x="174" y="50" width="34" height="36" fill="#C7C9CA"/><rect x="214" y="50" width="38" height="36" fill="#C7C9CA"/>
+      <!-- Block 3 (bot-left: vertical 3x2) -->
+      <rect x="8" y="94" width="36" height="34" fill="#C7C9CA"/><rect x="50" y="94" width="36" height="34" fill="#C7C9CA"/><rect x="92" y="94" width="34" height="34" fill="#C7C9CA"/>
+      <rect x="8" y="134" width="36" height="34" fill="#C7C9CA"/><rect x="50" y="134" width="36" height="34" fill="#C7C9CA"/><rect x="92" y="134" width="34" height="34" fill="#C7C9CA"/>
+      <!-- Block 4 (bot-right: horizontal 2x3) -->
+      <rect x="134" y="94" width="56" height="22" fill="#C7C9CA"/><rect x="196" y="94" width="56" height="22" fill="#C7C9CA"/>
+      <rect x="134" y="122" width="56" height="22" fill="#C7C9CA"/><rect x="196" y="122" width="56" height="22" fill="#C7C9CA"/>
+      <rect x="134" y="150" width="56" height="22" fill="#C7C9CA"/><rect x="196" y="150" width="56" height="22" fill="#C7C9CA"/>
+      <text x="130" y="192" text-anchor="middle" fill="#4A453F" font-size="10">Alternating 6-tile square blocks (2×3ft = 3×2ft = 6 ft)</text>
+    </g>
+    <g transform="translate(298,54)" font-size="11" fill="#2B2A28">
+      <text y="12" font-weight="700">Calibrated Waste Est.</text>
+      <text y="30" fill="#555">Outside: 12% G / 14% B</text>
+      <text y="46" fill="#555">Inside:   8% G / 10% B</text>
+      <text y="74" font-weight="700">Route 1 (Calibrated)</text>
+      <text y="90" fill="#555">531.6×836.4 mm faces</text>
+      <text y="106" fill="#555">1,828.8 mm exact block</text>
+      <text y="130" font-weight="700">Route 2 (Uncut Stock)</text>
+      <text y="146" fill="#555">1,920 mm block repeat</text>
+      <text y="160" fill="#555">(strips between blocks)</text>
+    </g>
+    <text x="20" y="280" fill="#4A453F" font-size="11">• Route 1 (shown): calibrated faces keep black strips around every tile in square 6×6 blocks.</text>
+    <text x="20" y="298" fill="#4A453F" font-size="11">• Route 2 (uncut 609.6×914.4 mm): tight 4 mm inner joints (~1,837 mm field) + 75 mm block frame.</text>
+    <text x="20" y="316" fill="#6D665E" font-size="10">• Ideal inside courtyard carpet; solid mortar backing required under all black T-junctions.</text>
+  </g>
+
+  <!-- P04 GRID -->
+  <g transform="translate(36,458)">
+    <rect width="436" height="330" rx="8" fill="#FFFFFF" stroke="#D7CFC4" stroke-width="1.5"/>
+    <rect width="436" height="34" rx="8" fill="#2B2A28"/>
+    <text x="16" y="22" fill="#F1E8D6" font-size="13" font-weight="700">P04 · GRID PATTERN (Aligned Stack Bond)</text>
+    <text x="420" y="22" text-anchor="end" fill="#9EE2B0" font-size="11" font-weight="700">#2 OUT · LOWEST WASTE</text>
+    <g transform="translate(24,48)">
+      <rect width="260" height="176" fill="#1F1F1F"/>
+      <rect x="8" y="8" width="76" height="48" fill="#C7C9CA"/><rect x="92" y="8" width="76" height="48" fill="#C7C9CA"/><rect x="176" y="8" width="76" height="48" fill="#C7C9CA"/>
+      <rect x="8" y="64" width="76" height="48" fill="#C7C9CA"/><rect x="92" y="64" width="76" height="48" fill="#C7C9CA"/><rect x="176" y="64" width="76" height="48" fill="#C7C9CA"/>
+      <rect x="8" y="120" width="76" height="48" fill="#C7C9CA"/><rect x="92" y="120" width="76" height="48" fill="#C7C9CA"/><rect x="176" y="120" width="76" height="48" fill="#C7C9CA"/>
+      <text x="130" y="192" text-anchor="middle" fill="#4A453F" font-size="10">Aligned orthogonally to gate line, drains &amp; strip</text>
+    </g>
+    <g transform="translate(298,54)" font-size="11" fill="#2B2A28">
+      <text y="12" font-weight="700">Calibrated Waste Est.</text>
+      <text y="30" fill="#2A6F44" font-weight="700">Outside: 5% G / 6% B</text>
+      <text y="46" fill="#2A6F44" font-weight="700">Inside:  4% G / 5% B</text>
+      <text y="74" font-weight="700">Est. Outside (10×3 m)</text>
+      <text y="92" fill="#555">~50–54 grey slabs</text>
+      <text y="108" fill="#555">~80–85 rmt black strip</text>
+      <text y="136" font-weight="700">Best Use</text>
+      <text y="152" fill="#2A6F44">Calmest minimalist look</text>
+    </g>
+    <text x="20" y="280" fill="#4A453F" font-size="11">• Absolute lowest waste of all 6 patterns; clean square ends at road &amp; crest drains.</text>
+    <text x="20" y="298" fill="#4A453F" font-size="11">• Continuous straight lines show lippage immediately — requires strict level screed bedding.</text>
+    <text x="20" y="316" fill="#6D665E" font-size="10">• Align movement joints directly along continuous grid strips to prevent cracking.</text>
+  </g>
+
+  <!-- P05 DIAGONAL -->
+  <g transform="translate(502,458)">
+    <rect width="436" height="330" rx="8" fill="#FFFFFF" stroke="#D7CFC4" stroke-width="1.5"/>
+    <rect width="436" height="34" rx="8" fill="#2B2A28"/>
+    <text x="16" y="22" fill="#F1E8D6" font-size="13" font-weight="700">P05 · DIAGONAL PATTERN (45° Grid)</text>
+    <text x="420" y="22" text-anchor="end" fill="#F2A09B" font-size="11" font-weight="700">INSIDE ONLY ADVICE</text>
+    <g transform="translate(24,48)">
+      <rect width="260" height="176" fill="#1F1F1F"/>
+      <rect x="6" y="6" width="248" height="14" fill="#B5B8BA"/>
+      <rect x="6" y="156" width="248" height="14" fill="#B5B8BA"/>
+      <g clip-path="url(#dgClip)">
+        <defs><clipPath id="dgClip"><rect x="8" y="24" width="244" height="128"/></clipPath></defs>
+        <g transform="translate(130,88) rotate(45)">
+          <rect x="-160" y="-120" width="70" height="44" fill="#C7C9CA"/><rect x="-82" y="-120" width="70" height="44" fill="#C7C9CA"/><rect x="-4" y="-120" width="70" height="44" fill="#C7C9CA"/><rect x="74" y="-120" width="70" height="44" fill="#C7C9CA"/>
+          <rect x="-160" y="-68" width="70" height="44" fill="#C7C9CA"/><rect x="-82" y="-68" width="70" height="44" fill="#C7C9CA"/><rect x="-4" y="-68" width="70" height="44" fill="#C7C9CA"/><rect x="74" y="-68" width="70" height="44" fill="#C7C9CA"/>
+          <rect x="-160" y="-16" width="70" height="44" fill="#C7C9CA"/><rect x="-82" y="-16" width="70" height="44" fill="#C7C9CA"/><rect x="-4" y="-16" width="70" height="44" fill="#C7C9CA"/><rect x="74" y="-16" width="70" height="44" fill="#C7C9CA"/>
+          <rect x="-160" y="36" width="70" height="44" fill="#C7C9CA"/><rect x="-82" y="36" width="70" height="44" fill="#C7C9CA"/><rect x="-4" y="36" width="70" height="44" fill="#C7C9CA"/><rect x="74" y="36" width="70" height="44" fill="#C7C9CA"/>
+          <rect x="-160" y="88" width="70" height="44" fill="#C7C9CA"/><rect x="-82" y="88" width="70" height="44" fill="#C7C9CA"/><rect x="-4" y="88" width="70" height="44" fill="#C7C9CA"/><rect x="74" y="88" width="70" height="44" fill="#C7C9CA"/>
+        </g>
+      </g>
+      <text x="130" y="192" text-anchor="middle" fill="#4A453F" font-size="10">Broad straight closure margins hide 45° triangles</text>
+    </g>
+    <g transform="translate(298,54)" font-size="11" fill="#2B2A28">
+      <text y="12" font-weight="700">Calibrated Waste Est.</text>
+      <text y="30" fill="#A62B24" font-weight="700">Outside: 19% G / 22% B</text>
+      <text y="46" fill="#555">Inside:  14% G / 16% B</text>
+      <text y="74" font-weight="700">Est. Outside (10×3 m)</text>
+      <text y="92" fill="#555">~63–68 grey slabs</text>
+      <text y="108" fill="#555">~100–108 rmt black strip</text>
+      <text y="136" font-weight="700">Trade Verdict</text>
+      <text y="152" fill="#A62B24">Highest cut waste</text>
+    </g>
+    <text x="20" y="280" fill="#4A453F" font-size="11">• Highest cutting waste; 45° lines cross both road &amp; crest drains creating triangle tips.</text>
+    <text x="20" y="298" fill="#4A453F" font-size="11">• Shown honestly outside with straight closure bands; best reserved for flat inside carpet.</text>
+    <text x="20" y="316" fill="#6D665E" font-size="10">• Centre diagonals symmetrically inside courtyard black perimeter to avoid tiny slivers.</text>
+  </g>
+
+  <!-- P06 BORDER + CORNER -->
+  <g transform="translate(968,458)">
+    <rect width="436" height="330" rx="8" fill="#FFFFFF" stroke="#D7CFC4" stroke-width="1.5"/>
+    <rect width="436" height="34" rx="8" fill="#2B2A28"/>
+    <text x="16" y="22" fill="#F1E8D6" font-size="13" font-weight="700">P06 · BORDER + CORNER DESIGN</text>
+    <text x="420" y="22" text-anchor="end" fill="#9EE2B0" font-size="11" font-weight="700">#1 INSIDE</text>
+    <g transform="translate(24,48)">
+      <rect width="260" height="176" fill="#1F1F1F"/>
+      <!-- Outer grey margin -->
+      <rect x="10" y="10" width="240" height="156" fill="#C7C9CA"/>
+      <!-- Inner black frame -->
+      <rect x="28" y="26" width="204" height="124" fill="#1F1F1F"/>
+      <!-- Corner accent notches -->
+      <rect x="10" y="10" width="26" height="24" fill="#1F1F1F"/><rect x="14" y="14" width="16" height="14" fill="#C7C9CA"/>
+      <rect x="224" y="10" width="26" height="24" fill="#1F1F1F"/><rect x="230" y="14" width="16" height="14" fill="#C7C9CA"/>
+      <rect x="10" y="142" width="26" height="24" fill="#1F1F1F"/><rect x="14" y="148" width="16" height="14" fill="#C7C9CA"/>
+      <rect x="224" y="142" width="26" height="24" fill="#1F1F1F"/><rect x="230" y="148" width="16" height="14" fill="#C7C9CA"/>
+      <!-- Inner 3x3 grid -->
+      <rect x="34" y="32" width="60" height="34" fill="#C7C9CA"/><rect x="100" y="32" width="60" height="34" fill="#C7C9CA"/><rect x="166" y="32" width="60" height="34" fill="#C7C9CA"/>
+      <rect x="34" y="72" width="60" height="34" fill="#C7C9CA"/><rect x="100" y="72" width="60" height="34" fill="#C7C9CA"/><rect x="166" y="72" width="60" height="34" fill="#C7C9CA"/>
+      <rect x="34" y="112" width="60" height="32" fill="#C7C9CA"/><rect x="100" y="112" width="60" height="32" fill="#C7C9CA"/><rect x="166" y="112" width="60" height="32" fill="#C7C9CA"/>
+      <text x="130" y="192" text-anchor="middle" fill="#4A453F" font-size="10">Framed courtyard carpet with 4 square corner returns</text>
+    </g>
+    <g transform="translate(298,54)" font-size="11" fill="#2B2A28">
+      <text y="12" font-weight="700">Calibrated Waste Est.</text>
+      <text y="30" fill="#555">Outside: 10% G / 16% B</text>
+      <text y="46" fill="#2A6F44" font-weight="700">Inside:   8% G / 12% B</text>
+      <text y="74" font-weight="700">Est. Inside (8×6 m)</text>
+      <text y="92" fill="#555">~82–90 grey slabs</text>
+      <text y="108" fill="#555">~130–145 rmt black</text>
+      <text y="136" font-weight="700">Best Use</text>
+      <text y="152" fill="#2A6F44">Flat inside courtyard</text>
+    </g>
+    <text x="20" y="280" fill="#4A453F" font-size="11">• Reads like a tailored stone carpet inside the house; naturally framed by charcoal dado.</text>
+    <text x="20" y="298" fill="#4A453F" font-size="11">• Cut corner inlays from stout square-ended pieces; keep corners clear of tyre turns outside.</text>
+    <text x="20" y="316" fill="#6D665E" font-size="10">• Pairs smoothly with Classic Brick (P01) or Grid (P04) on the exterior sloped ramp.</text>
+  </g>
+
+  <!-- Footer Civil Hold-Point Strip -->
+  <rect x="36" y="810" width="1368" height="142" rx="8" fill="#EFECE5" stroke="#C9BCAA" stroke-width="1.5"/>
+  <text x="58" y="836" fill="#232220" font-size="14" font-weight="700">MANDATORY SITE SURVEY &amp; STONE ORDERING HOLD POINTS (VERIFY BEFORE POURING PCC OR BUYING GRANITE)</text>
+  <text x="58" y="860" fill="#3E3A35" font-size="12">1. FINISH &amp; WET SLIP: Outside = 30–40 mm flamed/shot-blasted light speckled grey + matte flamed black strips; Inside = 20–30 mm honed/leathered grey + satin-honed black. Wet-test actual samples first.</text>
+  <text x="58" y="882" fill="#3E3A35" font-size="12">2. DEDICATED WALKING STRIP: Separate ~914 mm (~3 ft) clear width of visibly coarser bush-hammered transverse-grooved dark granite flanked by black strips straight to the right-end wicket.</text>
+  <text x="58" y="904" fill="#3E3A35" font-size="12">3. SLOPE &amp; DRAINS: ~2.0–2.3 ft rise over ~8–11.5 ft sloped run = ~17–29% mean grade (ESTIMATE). Survey road crown, wheel lines &amp; outfall; test loaded sedan breakover; fit BOTH flush road-edge &amp; crest SS 304 slot drains.</text>
+  <text x="58" y="926" fill="#3E3A35" font-size="12">4. STOCK BLANK CHECK: Clarify with stone yard whether "2×3 ft" means finished pitch (531.6×836.4 mm calibrated faces) or uncut blanks (609.6×914.4 mm, incurring ~20.25% trim loss if cut down for Route 1).</text>
+</svg>
