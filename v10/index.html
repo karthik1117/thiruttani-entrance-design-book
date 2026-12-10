@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entrance Design Book · V10</title>
+<style>
+:root{
+  --bg:#141413; --card:#1b1a18; --card2:#211f1c; --line:#2c2a26; --line2:#3a3732;
+  --text:#f3efe6; --muted:#a89f91; --faint:#7d766b; --accent:#c9a67d; --accent-ink:#1a1712;
+  --gold:#e2c27a; --warn:#d9a066; --ok:#a3b896; --stop:#e08070; --ta:#dcc6a2;
+  --sans:ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","Helvetica Neue",Arial,sans-serif;
+  --display:ui-sans-serif,-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Arial,sans-serif;
+  --tamil:"Tamil Sangam MN","Tamil MN","Noto Sans Tamil","Nirmala UI","Latha",ui-sans-serif,-apple-system,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--text)}
+img{display:block;max-width:100%}
+b,strong{color:var(--text);font-weight:650}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+
+:root{color-scheme:dark}
+[hidden]{display:none!important}
+button,input,select{font:inherit}
+button{cursor:pointer}
+button,a,input,select{-webkit-tap-highlight-color:transparent}
+button img{pointer-events:none}
+.wrap{max-width:1190px}
+.nav{position:sticky;z-index:5;top:0;background:rgba(20,20,19,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line2)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:61px}
+.brand{color:var(--text);font-weight:650;text-decoration:none;white-space:nowrap}
+.navlinks{display:flex;flex:1;min-width:0;gap:5px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--line2) transparent}
+.navlinks a{flex:none;padding:8px;color:var(--muted);font-size:.84rem;text-decoration:none}
+.navlinks a:hover{color:var(--text)}
+.lang{display:flex;gap:3px;background:var(--card2);border:1px solid var(--line2);border-radius:8px;padding:3px}
+.btn,.lang button,select{color:var(--text);background:var(--card);border:1px solid var(--line2);border-radius:8px;padding:7px 12px}
+.btn:hover,select:hover{border-color:var(--accent)}
+.lang button{font-size:.82rem;border:0;background:none;padding:5px 8px}
+.lang button[aria-pressed=true],.btn[aria-pressed=true]{background:var(--text);color:var(--accent-ink);border-color:var(--text)}
+.ta{display:none;font-family:var(--tamil);color:var(--ta);font-size:.82em;font-weight:400;letter-spacing:normal;line-height:1.55;margin-top:5px}
+.lang-ta .ta{display:block}
+h1,h2,h3,h4,p,figure{margin:0}
+h1,h2,h3{font-family:var(--display);line-height:1.12;letter-spacing:-.025em}
+h1{font-size:clamp(39px,5.2vw,67px);font-weight:800;margin:9px 0 15px}
+h2{font-size:clamp(28px,3.3vw,39px);font-weight:780}
+h3{font-size:clamp(21px,2.4vw,29px);font-weight:740}
+h4{font-size:1rem;line-height:1.35}
+.eyebrow{color:var(--accent);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700}
+.muted{color:var(--muted)}
+.small{font-size:.875rem}
+.lede{max-width:670px;color:var(--muted);font-size:clamp(1rem,1.7vw,1.125rem)}
+.hero{padding-top:48px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(245px,1fr);gap:24px;margin-top:25px;align-items:start}
+.hero-card,.review-card,.panel,.trade-sheet{background:var(--card);border:1px solid var(--line2);border-radius:12px;min-width:0}
+.hero-card,.review-card{overflow:hidden}
+.hero-info,.card-info,.panel,.trade-sheet{padding:16px}
+.hero-info h3{margin-bottom:4px}
+.figure-label{display:flex;justify-content:space-between;align-items:baseline;gap:6px 14px;flex-wrap:wrap}
+.hero-picks{display:grid;gap:8px}
+.hero-pick{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;padding:8px;color:var(--text);background:var(--card);border:1px solid var(--line2);border-radius:10px;text-align:left}
+.hero-pick[aria-pressed=true]{border-color:var(--accent);background:#24201a}
+.hero-pick img{width:84px;aspect-ratio:1.6;object-fit:cover;border-radius:5px}
+.hero-pick strong,.hero-pick small{display:block}
+.hero-pick small{line-height:1.35;color:var(--muted);margin-top:3px}
+.hero-pick .eyebrow{font-size:.67rem}
+.hero-link{display:inline-block;margin-top:10px}
+.stage{display:block;width:100%;background:#0d0d0c;border:0;padding:0;overflow:hidden;cursor:zoom-in}
+.stage img{width:100%;aspect-ratio:16/9;object-fit:contain}
+.status{font-size:.82rem;font-weight:650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.status.pass{color:var(--ok)}
+.status.not{color:var(--warn)}
+.sec{margin-top:64px;padding-top:52px;border-top:1px solid var(--line)}
+.sec-head{margin-bottom:23px}
+.sec-head p{margin-top:9px;color:var(--muted);max-width:740px}
+.jump-list,.controls,.moment-picks{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.jump-list a{color:var(--text);text-decoration:none;border:1px solid var(--line2);border-radius:8px;padding:6px 10px;font-size:.88rem}
+.jump-list a:hover{border-color:var(--accent)}
+.concept{margin-top:28px;padding-top:27px;border-top:1px solid var(--line)}
+.concept h3,.concept p{margin-top:6px}
+.concept .group-heading{margin:22px 0 9px}
+.concept .group-heading.pass{color:var(--ok)}
+.concept .group-heading.not{color:var(--warn)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;align-items:start}
+.card-info h4{margin:0}
+.card-info .flaw,.study-meta .flaw{margin:8px 0 0}
+.flaw,.note,.fix{color:var(--muted);font-size:.875rem}
+details.notes,details.shopping,details.fixture-guide{margin-top:12px}
+summary{cursor:pointer;color:var(--accent);font-weight:600}
+.notes summary{font-size:.82rem}
+.notes .fix{margin-top:7px}
+.shopping,.fixture-guide{background:var(--card);padding:12px 16px;border:1px solid var(--line2);border-radius:9px}
+.spec-list{margin:12px 0 0}
+.spec-list div{padding:9px 0;border-top:1px solid var(--line2)}
+.spec-list dt{font-weight:650}
+.spec-list dd{margin:1px 0 0;color:var(--muted)}
+.panel{padding:18px}
+.panel + .panel{margin-top:16px}
+.panel .stage{border-radius:8px;margin-top:12px}
+.moment-picks{gap:5px;margin-top:4px}
+.moment-picks button{font-size:.83rem}
+.range{display:grid;gap:3px;margin:12px 0 4px;font-size:.86rem}
+.range input{width:100%;margin:0;min-height:30px;accent-color:var(--accent);cursor:ew-resize}
+.study-meta{margin-top:12px}
+.study-meta .note{margin-top:6px}
+.select-row{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;align-items:end;margin-top:16px}
+.select-row label, .select-row select{display:block;width:100%;min-width:0}
+.select-row select{margin-top:4px;padding-right:10px}
+.compare-captions,.cs-split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.compare-captions .panel{margin:0}
+.cs-split .stage{margin-top:0}
+.wipe{position:relative;overflow:hidden;background:#0d0d0c;aspect-ratio:16/9;border-radius:8px;touch-action:pan-y;cursor:ew-resize;user-select:none}
+.wipe img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none}
+.wipe .wa{clip-path:inset(0 calc(100% - var(--p,50%)) 0 0)}
+.wipe-tag{position:absolute;top:8px;padding:3px 7px;background:#151413e8;color:#f3efe6;border-radius:5px;font-size:.75rem;font-weight:700;pointer-events:none}
+.wipe-tag.left{left:8px}.wipe-tag.right{right:8px}
+.wh{position:absolute;inset:0 auto 0 var(--p,50%);width:2px;transform:translateX(-50%);background:#f3efe6;pointer-events:none}
+.wh span{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:38px;height:38px;border:1px solid #fff;border-radius:50%;background:#151413dc;color:white}
+.compare-visual{margin-top:12px}
+.compare-visual + .range{margin-bottom:12px}
+.wipe+div{margin-top:8px}
+.compare-captions{margin-top:12px}
+.anat-grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px;margin-top:12px;align-items:start}
+.anat-photo{position:relative;background:#0d0d0c;border-radius:8px;overflow:hidden}
+.anat-photo img{width:100%;height:auto}
+.pin{position:absolute;transform:translate(-50%,-50%);display:grid;place-items:center;width:31px;height:31px;padding:0;border:1px solid #fff;border-radius:50%;background:#1a1712eb;color:#fff;font-weight:700}
+.pin[aria-pressed=true]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent-ink)}
+.anat-info p{margin-top:7px}
+.anat-legend{margin-top:11px}
+.anat-legend .btn{font-size:.8rem}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.calc-in,.calc-out{display:grid;gap:8px}
+.calc-field,.calc-result{padding:11px 13px;border:1px solid var(--line2);border-radius:8px;background:var(--card)}
+.calc-field label{display:block;font-weight:600;line-height:1.4}
+.calc-field input{width:95px;padding:4px 7px;background:var(--bg);border:1px solid var(--line2);border-radius:5px;color:var(--text);margin-top:6px}
+.calc-field .small{margin-left:7px}
+.calc-result .value{color:var(--accent);font-size:1.25rem;font-weight:700}
+.trade-controls{margin-bottom:12px}
+.trade-sheet + .trade-sheet{margin-top:12px}
+.trade-sheet ol{padding-left:22px;margin-bottom:0}
+.trade-sheet li + li{margin-top:12px}
+.trade-sheet li p{color:var(--muted)}
+#estimate-print{display:none}
+.site-footer{padding:24px 0 35px;color:var(--muted);font-size:.88rem}
+dialog.lb{padding:0;width:min(1160px,100% - 30px);max-width:none;max-height:calc(100dvh - 26px);color:var(--text);background:var(--bg);border:1px solid var(--line2);border-radius:12px}
+.lb::backdrop{background:#000d}
+.lb-toolbar{position:sticky;top:0;z-index:1;background:var(--bg);padding:9px;display:flex;justify-content:space-between;gap:6px}
+.lb-toolbar .controls{gap:4px}
+.lb-stage{max-height:68dvh;overflow:auto;background:#0d0d0c}
+.lb-stage img{display:block;margin:auto;width:100%;max-height:66dvh;object-fit:contain;cursor:zoom-in}
+.lb-stage.zoomed img{width:165%;max-width:none;max-height:none;cursor:zoom-out}
+.lb-caption{padding:14px 16px}
+.lb-caption p{margin-top:8px}
+@media(max-width:970px){
+  .nav .wrap{gap:9px}
+  .brand{font-size:.86rem}
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{gap:14px}
+}
+@media(max-width:700px){
+  html{scroll-padding-top:107px}
+  .wrap{padding:0 15px}
+  .nav .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;padding-top:8px;gap:3px 6px}
+  .navlinks{grid-column:1/-1;grid-row:2}
+  .navlinks a{padding:7px 8px}
+  .hero{padding-top:27px}
+  .hero-grid,.anat-grid,.calc-grid{grid-template-columns:1fr}
+  .hero-picks{grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .hero-pick{grid-template-columns:1fr;gap:4px}
+  .hero-pick img{display:none}
+  .hero-pick strong{line-height:1.22;font-size:.9rem}
+  .hero-pick small{font-size:.74rem}
+  .sec{margin-top:42px;padding-top:29px}
+  .panel,.card-info,.trade-sheet{padding:12px}
+  .pin{width:26px;height:26px;font-size:.77rem}
+}
+@media(max-width:480px){
+  .cards,.compare-captions{grid-template-columns:1fr}
+  .select-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .select-row button{grid-row:2;grid-column:1/-1;justify-self:start}
+  .figure-label{justify-content:flex-start}
+  .lb-toolbar .btn{padding:6px 8px}
+}
+@media print{
+  @page{size:A4;margin:14mm}
+  :root{color-scheme:light;--bg:#fff;--card:#fff;--card2:#fff;--line:#d6d1c8;--line2:#bdb6aa;--text:#151412;--muted:#3e3a34;--accent:#7a5a32;--warn:#8a4b12;--ok:#3f6a35;--ta:#5a4320}
+  body{font-size:10.5pt}
+  .nav,.no-print,.lb{display:none!important}
+  .hero{padding:0}
+  .hero-grid,.calc-grid{grid-template-columns:1fr 1fr}
+  .sec{padding-top:15px;margin-top:18px}
+  .stage{background:white}
+  .stage img{max-height:10cm}
+  .trade-sheet,.calc-result,.review-card,.panel{break-inside:avoid}
+  #estimate-print{display:block}
+  body[data-print=trade] main > :not(#trade),body[data-print=trade] .trade-sheet:not(.print-active){display:none!important}
+  body[data-print=trade] #trade{border-top:0;padding-top:0;margin-top:0}
+  body[data-print=trade] .trade-sheet{display:block!important}
+}
+</style>
+</head>
+<body>
+<div style="font:14px/1.5 system-ui,sans-serif;background:#251d16;color:#f7f1e8;padding:.55rem 1rem;display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;justify-content:center"><span>This is an earlier round.</span><a style="color:#ffd9a8" href="../index.html">Latest design book (V11)</a><a style="color:#ffd9a8" href="../library.html">Design library: every round</a></div>
+<nav class="nav" aria-label="Book sections">
+  <div class="wrap">
+    <a class="brand" href="#top">Entrance Design Book · V10</a>
+    <div class="navlinks">
+      <a href="#concepts">Concepts</a><a href="#seasons">Time &amp; season</a><a href="#lighting">Lighting</a>
+      <a href="#courtyard">Courtyard</a><a href="#details">Details</a><a href="#anatomy">Anatomy</a>
+      <a href="#tape">Tape calculator</a><a href="#trade">Trade sheets</a><a href="#earlier">V9</a>
+    </div>
+    <div class="lang" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ta" lang="ta" aria-pressed="false">தமிழ்</button>
+    </div>
+  </div>
+</nav>
+<main class="wrap" id="top">
+  <header class="hero">
+    <div class="eyebrow">Thiruttani residence · V10</div>
+    <h1>Entrance design book<span class="ta" lang="ta">நுழைவாயில் வடிவமைப்புப் புத்தகம்</span></h1>
+    <p class="lede">Six concepts for the house entrance, with published studies of the gate, stonework and lighting from the road and courtyard.</p>
+    <div class="hero-grid">
+      <figure class="hero-card">
+        <button type="button" class="stage" id="hero-open" aria-label="Enlarge featured view"><img id="hero-image" alt="" fetchpriority="high"></button>
+        <figcaption class="hero-info" id="hero-caption"></figcaption>
+      </figure>
+      <div>
+        <h2 class="eyebrow" id="hero-label" style="font-size:.75rem;margin-bottom:8px">Concepts with passed views<span class="ta" lang="ta">தேர்ச்சி பெற்ற காட்சிகள் உள்ள வடிவங்கள்</span></h2>
+        <div class="hero-picks" id="hero-picks" role="group" aria-labelledby="hero-label"></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec" id="concepts">
+    <header class="sec-head">
+      <h2>The six concepts<span class="ta" lang="ta">ஆறு வடிவங்கள்</span></h2>
+      <p id="publish"></p>
+    </header>
+    <nav class="jump-list" id="concept-links" aria-label="Concepts"></nav>
+    <div id="concept-list"></div>
+  </section>
+
+  <section class="sec" id="seasons">
+    <header class="sec-head">
+      <h2>Time of day &amp; season<span class="ta" lang="ta">நேரமும் பருவமும்</span></h2>
+      <p>Scrub from daylight to mist for X01 and X04. The circuit labels describe the intended scene. X01 dusk uses the published L-C study.</p>
+    </header>
+    <div id="season-list"></div>
+  </section>
+
+  <section class="sec" id="lighting">
+    <header class="sec-head">
+      <h2>X01 lighting scheme comparison<span class="ta" lang="ta">X01 விளக்கு அமைப்புகள் ஒப்பீடு</span></h2>
+      <p>Compare any two published dusk studies. The fixture packages describe the masterplan, and Astra’s review describes what each render shows.</p>
+    </header>
+    <div class="panel">
+      <div class="controls no-print" role="group" aria-label="Comparison mode">
+        <button class="btn" id="compare-wipe" type="button" aria-pressed="true">Wipe</button>
+        <button class="btn" id="compare-side" type="button" aria-pressed="false">Side by side</button>
+      </div>
+      <div class="select-row no-print">
+        <label for="compare-left">Left scheme<select id="compare-left"></select></label>
+        <button class="btn" type="button" id="compare-swap">Swap sides</button>
+        <label for="compare-right">Right scheme<select id="compare-right"></select></label>
+      </div>
+      <div class="compare-visual" id="compare-visual"></div>
+      <label class="range no-print" id="wipe-label" for="wipe-range">Wipe position<input id="wipe-range" type="range" min="0" max="100" value="50"></label>
+      <div class="compare-captions" id="compare-captions" aria-live="polite"></div>
+    </div>
+    <div class="panel" id="circuit-panel"></div>
+    <details class="fixture-guide"><summary>Seven fixture types<span class="ta" lang="ta">ஏழு வகை விளக்குகள்</span></summary><div id="fixture-list"></div></details>
+  </section>
+
+  <section class="sec" id="courtyard">
+    <header class="sec-head"><h2>Inside the courtyard<span class="ta" lang="ta">உள் முற்றம்</span></h2>
+      <p>From the courtyard, the wicket sits at the left beside R. The two flush grooves and unobstructed sliding pocket carry through both inside bays.</p>
+    </header>
+    <div class="cards" id="courtyard-list"></div>
+  </section>
+
+  <section class="sec" id="details">
+    <header class="sec-head"><h2>Detail close-ups<span class="ta" lang="ta">அருகுக் காட்சிகள்</span></h2></header>
+    <div class="cards" id="detail-list"></div>
+  </section>
+
+  <section class="sec" id="anatomy">
+    <header class="sec-head"><h2>Entrance anatomy<span class="ta" lang="ta">நுழைவாயிலின் பகுதிகள்</span></h2>
+      <p>Select a marker for the corresponding site detail.</p>
+    </header>
+    <div class="controls no-print" id="anat-choices" role="group" aria-label="Anatomy view"></div>
+    <div class="anat-grid">
+      <div class="anat-photo" id="anat-photo"></div>
+      <div class="panel anat-info" id="anat-info" aria-live="polite"></div>
+    </div>
+    <div class="controls anat-legend no-print" id="anat-legend" role="group" aria-label="Anatomy markers"></div>
+  </section>
+
+  <section class="sec" id="tape">
+    <header class="sec-head"><h2>Tape calculator<span class="ta" lang="ta">அளவுக் கணிப்பான்</span></h2>
+      <p>Enter site readings to check gate reveal, overhead clearance, pocket fit, ramp grade and hanging plaque clearance. Placeholder values are estimates.</p>
+    </header>
+    <div class="calc-grid">
+      <div class="calc-in" id="calc-in"></div>
+      <div class="calc-out" id="calc-out" aria-live="polite"></div>
+    </div>
+    <div class="controls no-print" style="margin-top:12px"><button type="button" class="btn" id="calc-reset">Reset readings</button></div>
+  </section>
+
+  <section class="sec" id="trade">
+    <header class="sec-head"><h2>Trade sheets<span class="ta" lang="ta">தொழிலாளர் வழிகாட்டி</span></h2>
+      <p id="estimate-print"></p>
+      <p>Choose a trade to read or print its build steps. Concept-specific finishes are in the shopping lists.</p>
+    </header>
+    <div class="trade-controls controls no-print" id="trade-controls" role="group" aria-label="Select trade"></div>
+    <div id="trade-sheets"></div>
+    <div class="controls no-print" style="margin-top:12px">
+      <button type="button" class="btn" id="print-trade">Print selected trade</button>
+      <button type="button" class="btn" id="print-book">Print whole book</button>
+    </div>
+  </section>
+
+  <section class="sec" id="earlier">
+    <header class="sec-head">
+      <h2>Earlier design round<span class="ta" lang="ta">முந்தைய வடிவமைப்புகள்</span></h2>
+      <p><a id="v9-link" href="../v9/">Open the V9 Entrance Design Book</a></p>
+    </header>
+  </section>
+  <footer class="site-footer" id="footer"></footer>
+</main>
+
+<dialog class="lb" id="lightbox" aria-labelledby="lightbox-title">
+  <div class="lb-toolbar">
+    <div class="controls">
+      <button type="button" class="btn" id="lb-prev" aria-label="Previous image">←</button>
+      <button type="button" class="btn" id="lb-next" aria-label="Next image">→</button>
+      <button type="button" class="btn" id="lb-zoom" aria-pressed="false">Zoom</button>
+    </div>
+    <button type="button" class="btn" id="lb-close">Close</button>
+  </div>
+  <div class="lb-stage" id="lb-stage"><img id="lb-image" alt=""></div>
+  <div class="lb-caption" id="lb-caption"></div>
+</dialog>
+
+<script src="gallery-data.js"></script>
+<script src="design-book-data.js"></script>
+<script src="book.js"></script>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Every entrance design made for the house in Thiruttani, grouped by round and by design.">
+<title>Design Library · Thiruttani Entrance</title>
+<link rel="stylesheet" href="book.css">
+<link rel="stylesheet" href="lib/library.css">
+<script defer src="lib/data.js"></script>
+<script defer src="lib/library.js"></script>
+</head>
+<body>
+<header class="masthead" id="top">
+  <a class="wordmark" href="#/">Thiruttani <span>Library</span></a>
+  <nav aria-label="Site">
+    <a href="index.html">V11 design book</a>
+    <a href="#/">All rounds</a>
+  </nav>
+  <form class="search" role="search" id="search">
+    <label class="hidden" for="q">Search designs</label>
+    <input id="q" type="search" placeholder="Search a design, e.g. Kovil or N05" autocomplete="off">
+  </form>
+</header>
+<main id="view" tabindex="-1"><p class="small">Loading the library…</p></main>
+<footer><a href="#top">Back to top</a><span>Thiruttani · Design library</span></footer>
+<dialog id="viewer" aria-label="Image viewer">
+  <div class="viewer-bar">
+    <p id="viewer-title"></p>
+    <button type="button" id="viewer-close" aria-label="Close">Close ✕</button>
+  </div>
+  <div class="viewer-stage">
+    <button type="button" class="step" id="viewer-prev" aria-label="Previous image">‹</button>
+    <img id="viewer-image" alt="">
+    <button type="button" class="step" id="viewer-next" aria-label="Next image">›</button>
+  </div>
+  <div class="viewer-notes">
+    <p id="viewer-note"></p>
+    <p class="small" id="viewer-file"></p>
+  </div>
+</dialog>
+</body>
+</html>

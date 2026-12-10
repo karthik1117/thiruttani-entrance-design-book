@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiruttani Entrance · V11 Contact Sheet</title>
+<style>
+  :root { color-scheme: dark; font: 16px/1.5 system-ui,sans-serif; background:#141816; color:#f6f2e9; }
+  body { max-width: 1500px; margin:auto; padding:clamp(1rem,4vw,3.5rem); }
+  h1,h2,h3 { line-height:1.13; margin:0; font-family:Georgia,serif; font-weight:normal; }
+  h1 { font-size:clamp(2.4rem,6vw,4.75rem); }
+  h2 { font-size:clamp(1.7rem,3vw,2.5rem); margin-bottom:1rem; }
+  h3 { font-size:1.75rem; }
+  header { margin-bottom:3.25rem; }
+  section { margin-bottom:3rem; }
+  .grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem; }
+  article { background:#1e2520; border:1px solid #3a4339; overflow:hidden; border-radius:.5rem; }
+  .details { padding:1rem 1.25rem 1.25rem; }
+  img { display:block; width:100%; height:auto; aspect-ratio:1672/941; object-fit:contain; background:#111; }
+  a { color:#f1d1a4; }
+  a:focus-visible { outline:3px solid #f1d1a4; outline-offset:3px; }
+  p { margin:.45rem 0 0; }
+  .meta { color:#c2c9bd; font-size:.88rem; margin:0 0 .4rem; }
+  .note { color:#e6d9c2; font-size:.95rem; }
+  @media(max-width:760px) { .grid { grid-template-columns:1fr; } }
+</style>
+<script defer src="v11-data.js"></script>
+</head>
+<body>
+<header>
+  <h1>Thiruttani Entrance</h1>
+<p><a href="index.html">Open the V11 Entrance Design Book</a></p>
+<p><a href="index.html#construction">See the three lighting plans</a></p>
+  <p>V11 · Entrance design studies</p>
+  <p id="verdict-summary"></p>
+</header>
+<main id="gallery"></main>
+<noscript>This contact sheet requires JavaScript. The original images are in the renders folder.</noscript>
+<template id="card">
+  <article>
+    <a><img width="1672" height="941" loading="lazy"></a>
+    <div class="details">
+      <p class="meta"></p>
+      <h3></h3>
+      <p class="idea"></p>
+      <p class="note"><strong></strong> <span></span></p>
+    </div>
+  </article>
+</template>
+<script>
+window.addEventListener("DOMContentLoaded", () => {
+  const all = window.V11_RENDERS;
+  const passes = all.filter(item => item.verdict === "Passed").length;
+  document.getElementById("verdict-summary").textContent =
+    `${passes} Passed · ${all.length - passes} Not passed`;
+  const views = [
+    ["Road-left · blue hour", "ROAD_LEFT_DUSK"],
+    ["Front · blue hour", "FRONT_DUSK"],
+    ["Soft morning", "FRONT_MORNING"]
+  ];
+  const covered = new Set(views.map(([, suffix]) => suffix));
+  for (const { slot, view } of all) {
+    const suffix = slot.slice(slot.indexOf("_") + 1);
+    if (!covered.has(suffix)) {
+      views.push([view, suffix]);
+      covered.add(suffix);
+    }
+  }
+  for (const [label, suffix] of views) {
+    const items = all.filter(item => item.slot.slice(item.slot.indexOf("_") + 1) === suffix);
+    if (items.length === 0) continue;
+    const section = document.createElement("section");
+    const title = document.createElement("h2");
+    title.textContent = label;
+    const grid = document.createElement("div");
+    grid.className = "grid";
+    for (const item of items) {
+      const card = document.getElementById("card").content.cloneNode(true);
+      const link = card.querySelector("a");
+      link.href = item.file;
+      const image = card.querySelector("img");
+      image.src = item.file;
+      image.alt = item.concept + " · " + item.view;
+      card.querySelector(".meta").textContent = item.slot.split("_")[0] + " · " + item.view;
+      card.querySelector("h3").textContent = item.concept;
+      card.querySelector(".idea").textContent = item.idea;
+      card.querySelector("strong").textContent = (item.verdict === "Passed" ? "✅ " : "⚠ ") + item.verdict + ".";
+      card.querySelector(".note span").textContent = item.flaw + (item.review === "independent review" ? " (Independent review)" : "");
+      grid.append(card);
+    }
+    section.append(title, grid);
+    document.getElementById("gallery").append(section);
+  }
+});
+</script>
+</body>
+</html>
