@@ -3,61 +3,239 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Entrance designs for the compound wall and main gate in Thiruttani, Tamil Nadu.">
+<meta name="robots" content="noindex, nofollow">
 <title>Entrance Design Book · Thiruttani</title>
-<link rel="stylesheet" href="book.css">
-<script defer src="v11-data.js"></script>
-<script defer src="archive-data.js"></script>
-<script defer src="trade-data.js"></script>
-<script defer src="book.js"></script>
+<style>
+:root{--bg:#f6f2ea;--card:#fffdf8;--ink:#2a211a;--muted:#75695c;--line:#e2d8c8;--accent:#8a3d1c;--accent-ink:#fff;--chip:#efe6d6;--good:#1f7a45;--bad:#b3541e;--study:#3d5f8a;--shadow:0 1px 2px rgba(60,40,20,.08),0 6px 18px rgba(60,40,20,.06)}
+@media (prefers-color-scheme:dark){:root{--bg:#171411;--card:#211d19;--ink:#efe8dd;--muted:#a89c8c;--line:#3a332b;--accent:#e0a064;--accent-ink:#1c140c;--chip:#2e2822;--good:#7fd19b;--bad:#f0a070;--study:#9bb8e0;--shadow:none}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+a{color:var(--accent)}
+header{padding:22px 16px 8px;max-width:1280px;margin:0 auto}
+h1{font:600 clamp(24px,5vw,34px)/1.15 Georgia,"Times New Roman",serif;margin:0 0 6px;letter-spacing:.2px}
+.sub{color:var(--muted);margin:0;max-width:75ch}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;max-width:1280px;margin:0 auto;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:8px 14px;font:inherit;font-size:15px;cursor:pointer;white-space:nowrap}
+.tab small{color:var(--muted);margin-left:6px;font-variant-numeric:tabular-nums}
+.tab.on{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.tab.on small{color:inherit;opacity:.8}
+.tab.sep{margin-left:10px}
+main{max-width:1280px;margin:0 auto;padding:16px 16px 80px}
+.rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin:8px 0 4px}
+.rhead h2{font:600 24px/1.2 Georgia,serif;margin:0}
+.rhead .date{color:var(--muted)}
+.note{color:var(--muted);margin:0 0 14px;max-width:80ch}
+.lead{font-size:17px;max-width:72ch;margin:6px 0 10px}
+.howto{margin:0 0 6px;padding-left:22px;max-width:80ch}.howto li{margin:0 0 4px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.f{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.f small{color:var(--muted);margin-left:4px}
+.f.on{background:var(--chip);border-color:var(--accent);font-weight:600}
+h3.sec{font:600 14px/1.3 system-ui,sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:26px 0 10px;padding-top:14px;border-top:1px solid var(--line)}
+.group{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin:0 0 16px;box-shadow:var(--shadow)}
+.group.rec{border-color:var(--accent)}
+.ghead{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-bottom:4px}
+.gid{font:600 13px/1 ui-monospace,Menlo,monospace;background:var(--chip);border-radius:6px;padding:5px 7px}
+.gname{font:600 19px/1.25 Georgia,serif}
+.chip{font-size:12.5px;border-radius:999px;padding:3px 9px;background:var(--chip);color:var(--ink)}
+.desc{color:var(--muted);font-size:14px;margin:6px 0 0}
+.desc summary{cursor:pointer;color:var(--accent)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+@media (min-width:700px){.grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
+.pic{position:relative;border:0;padding:0;background:var(--chip);border-radius:10px;overflow:hidden;cursor:zoom-in;text-align:left;color:inherit;font:inherit;display:flex;flex-direction:column}
+.pic img{display:block;width:100%;height:auto;aspect-ratio:var(--ar);object-fit:cover;background:var(--chip)}
+.pic.hero{grid-column:span 2;grid-row:span 2}
+.cap{padding:6px 8px 8px;font-size:12.5px;line-height:1.3;display:flex;gap:6px;align-items:flex-start}
+.dot{flex:0 0 auto;width:9px;height:9px;border-radius:50%;margin-top:4px;background:var(--muted)}
+.dot.P{background:var(--good)}.dot.N{background:var(--bad)}.dot.S{background:var(--study)}.dot.A,.dot.H{background:transparent;border:1.5px solid var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--muted);font-size:13px;margin:-6px 0 14px}.legend span{display:inline-flex;gap:5px;align-items:center}.legend .dot{margin:0}
+.empty{color:var(--muted);padding:30px 0}
+.more{border:1px dashed var(--line);background:transparent;color:var(--accent);border-radius:10px;font:inherit;font-size:14px;cursor:pointer;min-height:60px}
+.pick{display:grid;gap:14px}
+@media (min-width:820px){.pick{grid-template-columns:minmax(300px,420px) 1fr}}
+.pick .shots{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-content:start}
+.pick .shots .pic.big{grid-column:1/-1}
+.role{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+.verdict{margin:4px 0 10px}
+.pc{display:grid;gap:10px;margin:0 0 8px}
+@media (min-width:620px){.pc{grid-template-columns:1fr 1fr}}
+.pc h4,.chg h4{margin:0 0 4px;font-size:13px;text-transform:uppercase;letter-spacing:.06em}
+.pc .good h4{color:var(--good)}.pc .bad h4{color:var(--bad)}
+.pc ul{margin:0;padding-left:18px;font-size:14.5px}.pc li{margin:0 0 5px}
+.chg{border-top:1px solid var(--line);padding-top:8px;font-size:14.5px}
+.trade{font-size:14px;margin-top:8px}.trade summary{cursor:pointer;color:var(--accent);font-weight:600}
+.trade dl{display:grid;grid-template-columns:max-content 1fr;gap:4px 12px;margin:8px 0}.trade dt{font-weight:600}.trade dd{margin:0}
+.trade img{max-width:100%;background:#fff;border-radius:8px;margin-top:6px}
+.rowc{display:grid;grid-template-columns:120px 1fr;gap:12px;align-items:start;padding:10px 0;border-top:1px solid var(--line)}
+.rowc:first-child{border-top:0}
+.rowc .pic img{aspect-ratio:3/2}
+.rowc p{margin:2px 0 0;font-size:14.5px}
+.quick{list-style:none;margin:0 0 6px;padding:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden;max-width:760px}
+.quick li{border-top:1px solid var(--line)}.quick li:first-child{border-top:0}
+.quick a{display:grid;grid-template-columns:96px 1fr;gap:12px;align-items:center;padding:8px 12px 8px 8px;color:inherit;text-decoration:none}
+.quick img{width:96px;height:64px;object-fit:cover;border-radius:6px;display:block}
+.quick b{display:block;color:var(--ink);font:600 16px/1.25 Georgia,serif}.quick span{font-size:13px;color:var(--muted)}
+.lib{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media (min-width:700px){.lib{grid-template-columns:repeat(3,1fr)}}@media (min-width:1050px){.lib{grid-template-columns:repeat(4,1fr)}}
+.li{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.li.sel{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
+.zb{position:relative;overflow:hidden;aspect-ratio:4/3;background:var(--chip);border:0;padding:0;cursor:zoom-in;display:block;width:100%}
+.zb img{width:100%;height:100%;object-fit:cover;display:block}
+.rk{position:absolute;left:6px;top:6px;background:var(--accent);color:var(--accent-ink);font:700 13px/1 system-ui;border-radius:999px;padding:5px 8px}
+.li .b{padding:8px 9px 10px;font-size:13px;line-height:1.35;flex:1;display:flex;flex-direction:column;gap:4px}
+.li .tt{font:600 15px/1.25 Georgia,serif}.li .cd{color:var(--muted);font-size:12px}.li .cn{color:var(--bad)}
+.use{margin-top:auto;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:6px 8px;font:inherit;font-size:13px;cursor:pointer}
+.li.sel .use{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.bld{display:grid;gap:10px;max-width:760px}.bld label{font-size:13px;color:var(--muted);display:block}
+.bld select{width:100%;font:inherit;font-size:15px;padding:8px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.prompt{background:var(--chip);border-radius:8px;padding:10px;font-size:13.5px;line-height:1.45;white-space:pre-wrap;margin:6px 0}
+.copy{border:1px solid var(--accent);background:transparent;color:var(--accent);border-radius:8px;padding:7px 12px;font:inherit;font-size:14px;cursor:pointer}
+.links{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}.links a{border:1px solid var(--line);background:var(--card);border-radius:8px;padding:7px 12px;text-decoration:none;font-size:14px}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(12,9,6,.94);display:none;flex-direction:column;color:#f3ece2}
+#lb.on{display:flex}
+#lbtop{display:flex;align-items:center;gap:10px;padding:10px 12px;font-size:14px}
+#lbtop .sp{flex:1}
+#lb button,#lb a.btn{background:rgba(255,255,255,.12);color:#fff;border:0;border-radius:8px;padding:9px 13px;font:inherit;font-size:14px;cursor:pointer;text-decoration:none}
+#lbimg{flex:1;min-height:0;display:flex;align-items:center;justify-content:center;position:relative;touch-action:pan-y}
+#lbimg img{max-width:100%;max-height:100%;object-fit:contain}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);font-size:26px!important;padding:14px 16px!important}
+#prev{left:8px}#next{right:8px}
+#lbcap{padding:10px 16px 18px;font-size:14.5px;line-height:1.4;max-width:900px;margin:0 auto;width:100%}
+#lbcap b{font-weight:600}
+footer{max-width:1280px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:13.5px}
+</style>
 </head>
-<body data-original="original.jpg">
-<header class="masthead" id="top">
-  <a class="wordmark" href="#top">Thiruttani <span>V11</span></a>
-  <nav aria-label="Book sections">
-    <a href="#favourites">Favourites</a>
-    <a href="#construction">Trades and lighting</a>
-    <a href="#studies">Studies</a>
-    <a href="#archive">Archive</a>
-    <a href="library.html">Library</a>
-  </nav>
+<body>
+<header>
+  <h1>Entrance Design Book</h1>
+  <p class="sub" id="sub"></p>
 </header>
-<main>
-  <section id="favourites" aria-labelledby="main-title">
-    <div class="intro">
-      <p class="place">THIRUTTANI, TAMIL NADU</p>
-      <h1 id="main-title">Entrance Design Book</h1>
-      <p>Three directions for the compound wall and main gate. Switch the light or move the slider to compare each design with the site.</p>
-    </div>
-    <div class="favourites" id="favourite-cards"></div>
-  </section>
-  <section class="section" id="construction">
-    <h2>Trade notes and lighting plans</h2>
-    <div class="site-notes">
-      <div><h3>Wall and levels</h3><p>Keep the four RCC pillars and flat canopy. Lower the top block course of the two solid bays and finish with a thin coping and drip. Survey levels before laying out the forecourt. Allow for the roughly 2–2.3 ft rise from road to gate, followed by a roughly 3.5–4 ft level landing. Verify clearance and drainage before fixing these dimensions.</p></div>
-      <div><h3>Stone and access</h3><p>Use matte, fine-speckled 2 × 3 ft granite in running bond with thin black strips. Set five across the approximately 15 ft opening and confirm the count with a dry lay. Run a 3–3.5 ft dark textured strip directly to the 2.5–3 ft inset door. Locate the tap and flush drain beside the clear scooter area.</p></div>
-      <div><h3>Gate and controls</h3><p>Use a single SS304 sliding frame, with a continuous perimeter rail, inset wicket, recessed running track and a clear runback behind the two left bays. Confirm guide, stop and lock details with the fabricator. Separate all-night, evening and festive circuits. Confirm existing spot cutouts and provide a dry, accessible driver and timer location.</p></div>
-    </div>
-    <div id="trade-cards"></div>
-    <p class="small">Fixture estimates are equipment-only in INR. Allow separately for compatible drivers, exterior enclosures, wiring, controls and labour. Check the model’s optics, ingress rating and cutout against the site before ordering.</p>
-    <p class="sources">Reference fittings <a href="https://jainsonslightsonline.com/collections/cob-led-downlights/products/js-elt-pearl-ip65-cob-led-downlight-outdoor-rimless-with-rim">Ceiling spot</a> · <a href="https://lumencity.in/product/3w-led-step-light/">Path marker</a> · <a href="https://vgolyledlights.com/home/product_detail/MTY1">Wall light</a> · <a href="https://jainsonslightsonline.com/products/js-ll-1212s-24v-12w-m-ip67-120led-side-view-led-neo-flex?variant=50076806545685">Linear light</a></p>
-  </section>
-  <section class="section" id="studies">
-    <h2>Design studies</h2>
-    <label>Concept <select id="concept-select"></select></label>
-    <div class="study-grid" id="study-grid"></div>
-    <p><a href="contact-sheet.html">Open the full contact sheet</a></p>
-  </section>
-  <section class="section" id="archive">
-    <h2>Archive</h2>
-    <p>The <a href="library.html">design library</a> holds every image from every round, grouped by round and design: passed views, views that did not pass, and every attempt.</p>
-    <div class="previous"><a href="library.html">Design library · all rounds</a><a href="v10/">V10 design book</a><a href="v9/">V9 design book</a><a href="library.html#/NOV">November themes in the library</a></div>
-    <h3>Earlier approved designs</h3>
-    <label>Theme <select id="archive-theme"><option value="">All themes</option></select></label>
-    <p class="small" id="archive-count" aria-live="polite"></p>
-    <div class="archive-grid" id="archive-grid"></div>
-  </section>
-</main>
-<footer><a href="#top">Back to top</a><span>Thiruttani · Entrance Design Book</span></footer>
+<nav><div class="tabs" id="tabs"></div></nav>
+<main id="main"></main>
+<footer id="foot"></footer>
+<div id="lb" role="dialog" aria-modal="true" aria-label="Picture viewer">
+  <div id="lbtop"><span id="lbcount"></span><span class="sp"></span><a class="btn" id="lbfull" target="_blank" rel="noopener">Full size</a><button id="lbclose" aria-label="Close">Close ✕</button></div>
+  <div id="lbimg"><button class="arrow" id="prev" aria-label="Previous picture">‹</button><img id="lbi" alt=""><button class="arrow" id="next" aria-label="Next picture">›</button></div>
+  <div id="lbcap"></div>
+</div>
+<script src="lib/data.js"></script>
+<script src="picks.js"></script>
+<script src="v11/trade-data.js"></script>
+<script>
+const L=window.LIBRARY,P=window.PICKS,T=window.V11_TRADES||{},$=q=>document.querySelector(q);
+const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const ST={P:'Passed',N:'Not passed',H:'Held',A:'Attempt',S:'Study or drawing'},ORDER={P:0,H:1,S:2,N:3,A:4};
+const cropOf=(k,c)=>'lib/z/'+k+'-'+c.join('-')+'.jpg';
+const thumb=k=>L.dims[k][2]==='svg'?'lib/f/'+k+'.svg':'lib/t/'+k+'.jpg',full=k=>'lib/f/'+k+'.'+L.dims[k][2];
+// Index every picture by round and file name (also the copies listed as "also saved as").
+const IX={};let total=0;
+L.rounds.forEach(r=>{r.count=0;r.passed=0;r.sections.forEach(s=>s.designs.forEach(d=>d.items.forEach(it=>{r.count++;total++;if(it[1]==='P')r.passed++;
+  const rec={k:it[0],s:it[1],l:it[2],n:it[4],r,d};IX[r.id+'/'+it[3]]=rec;
+  const also=it[5]==null?[]:Array.isArray(it[5])?it[5]:String(it[5]).split(/,\s*/);also.forEach(a=>{if(!IX[r.id+'/'+a])IX[r.id+'/'+a]=rec})})))});
+function ref(x){if(!x)return null;const [rid,f]=x;if(f)return IX[rid+'/'+f]||null;
+  const r=L.rounds.find(r=>r.id===rid);for(const s of r.sections)for(const d of s.designs)for(const it of d.items)if(it[1]==='P')return IX[rid+'/'+it[3]];return null}
+let cur=null,filter=null,list=[],idx=0;const SEL={},SHOWALL={};
+$('#sub').textContent=`Every design made for the compound wall and gate: ${total.toLocaleString('en-IN')} pictures of ${L.rounds.reduce((n,r)=>n+r.sections.reduce((m,s)=>m+s.designs.length,0),0)} designs in ${L.rounds.length} rounds, newest first. Start with Best picks. Tap any picture to see it large.`;
+$('#foot').innerHTML=`The pictures are computer-drawn design studies of the real site photo, not photographs of finished work. Sizes come from site measurements, never from a picture. Updated ${esc(P.updated)}. More detail: <a href="v11/">V11 detailed book</a> (trade notes, lighting plans, before and after) · <a href="v10/">V10 book</a> · <a href="v9/">V9 book</a>.`;
+const tabs=$('#tabs');
+function addTab(k,html,cls){const b=document.createElement('button');b.className='tab'+(cls?' '+cls:'');b.dataset.k=k;b.innerHTML=html;b.onclick=()=>{location.hash=k};tabs.appendChild(b)}
+addTab('picks','★ Best picks<small>'+P.shortlist.length+'</small>');
+addTab('parts','Top picks by part<small>'+P.library.groups.length+'</small>');
+L.rounds.forEach((r,i)=>addTab(r.id,`${esc(r.label)}<small>${r.count}</small>`,i===0?'sep':''));
+function mark(k){tabs.querySelectorAll('.tab').forEach(b=>{const on=b.dataset.k===k;b.classList.toggle('on',on);if(on)b.scrollIntoView({inline:'center',block:'nearest'})})}
+function push(rec,title){return list.push({rec,title})-1}
+function pbtn(rec,label,cls,title){if(!rec)return '';const n=push(rec,title);
+  return `<button class="pic ${cls||''}" data-n="${n}"><img loading="lazy" decoding="async" src="${thumb(rec.k)}" style="--ar:${cls==='big'?'3/2':'1/1'}" alt="${esc(label||rec.l)}">${label!==false?`<span class="cap"><span>${esc(label||rec.l)}</span></span>`:''}</button>`}
+function renderPicks(){
+  mark('picks');list=[];
+  let h=`<div class="rhead"><h2>Best picks</h2><span class="date">updated ${esc(P.updated)}</span></div><p class="lead">${esc(P.headline)}</p><p class="note">${esc(P.intro)}</p>`;
+  h+='<h3 class="sec">How to use this book</h3><ol class="howto">'+P.howto.map(x=>`<li>${esc(x)}</li>`).join('')+'</ol>';
+  h+='<h3 class="sec">The four to consider, in short</h3><ol class="quick">'+P.shortlist.map(d=>{const r=ref(d.imgs[0]);return `<li><a href="#picks" data-j="p-${d.code}"><img src="${thumb(r.k)}" alt=""><span><b>${esc(d.name)}</b>${esc(d.role)} · ${esc(d.code)}</span></a></li>`}).join('')+'</ol>';
+  h+='<h3 class="sec">The shortlist</h3>';
+  P.shortlist.forEach((d,i)=>{
+    const t=d.trades&&T[d.trades];
+    const trade=t?`<details class="trade"><summary>What each trade does, paint and lighting plan</summary><dl><dt>Paint</dt><dd>${esc(t.paint.join(' · '))}</dd><dt>Mason</dt><dd>${esc(t.mason)}</dd><dt>Painter</dt><dd>${esc(t.painter)}</dd><dt>Gate maker</dt><dd>${esc(t.fabricator)}</dd><dt>Electrician</dt><dd>${esc(t.electrician)}</dd><dt>Hero light</dt><dd>${esc(t.feature)}: ${esc(t.featureMount)} ${esc(t.qty)}, ${esc(t.price)} (estimate)</dd></dl><img loading="lazy" src="v11/lighting/${d.trades}.svg" alt="Numbered lighting plan for ${esc(d.name)}"><p class="note">Full fitting table: <a href="v11/#construction">V11 detailed book</a>.</p></details>`:'';
+    h+=`<section id="p-${d.code}" class="group${i===0?' rec':''}" style="scroll-margin-top:70px"><div class="pick"><div class="shots">${d.imgs.map((x,j)=>pbtn(ref(x),x[2],j===0?'big':'',d.code+' · '+d.name)).join('')}</div><div>
+    <div class="role">${i+1}. ${esc(d.role)}</div><div class="ghead"><span class="gid">${esc(d.code)}</span><span class="gname">${esc(d.name)}</span></div>
+    <p class="verdict">${esc(d.verdict)}</p>
+    <div class="pc"><div class="good"><h4>Good</h4><ul>${d.pros.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div><div class="bad"><h4>Watch out</h4><ul>${d.cons.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div></div>
+    <div class="chg"><h4>Change before building</h4>${esc(d.change)}</div>${trade}
+    <p class="note" style="margin-top:8px"><a href="#V11/${d.code}" data-goto="V11" data-d="${d.code}">See all ${esc(d.name)} pictures →</a></p></div></div></section>`});
+  const rows=arr=>`<section class="group">${arr.map(d=>{const r=ref(d.img);return `<div class="rowc">${pbtn(r,false,'',d.code+' · '+d.name)}<div><div class="ghead"><span class="gid">${esc(d.code)}</span><span class="gname" style="font-size:16px">${esc(d.name)}</span></div><p>${esc(d.why)}</p></div></div>`}).join('')}</section>`;
+  h+='<h3 class="sec">Also worth a look</h3>'+rows(P.also);
+  h+='<h3 class="sec">Do not build as drawn</h3>'+rows(P.avoid);
+  $('#main').innerHTML=h;
+}
+function renderParts(){
+  const G=P.library;mark('parts');
+  G.groups.forEach(g=>{if(SEL[g.key]==null)SEL[g.key]=0});
+  list=[];let h=`<div class="rhead"><h2>Top picks by part</h2><span class="date">updated ${esc(P.updated)}</span></div><p class="lead">${esc(G.intro)}</p>`;
+  h+='<p class="note">Jump to: '+G.groups.map(g=>`<a href="#parts" data-j="g-${g.key}">${esc(g.title)}</a>`).join(' · ')+' · <a href="#parts" data-j="g-build">Build your own</a></p>';
+  G.groups.forEach(g=>{
+    h+=`<h3 class="sec" id="g-${g.key}" style="scroll-margin-top:70px">${esc(g.title)}</h3><p class="note">${esc(g.note)}</p><div class="lib">`;
+    g.items.forEach((it,i)=>{const r=ref(it.img);if(!r)return;const n=push(r,it.code+' · '+it.title);
+      h+=`<div class="li${SEL[g.key]===i?' sel':''}"><button class="zb pic" data-n="${n}"><img loading="lazy" decoding="async" src="${it.crop?cropOf(r.k,it.crop):thumb(r.k)}" alt="${esc(it.title)}"><span class="rk">${i+1}</span></button><div class="b"><span class="tt">${esc(it.title)}</span><span class="cd">${esc(it.code)}${r.d.name&&!/^Granite|^R0/.test(r.d.name)?' · '+esc(r.d.name):''}</span><span>${esc(it.why)}</span>${it.con?`<span class="cn">${esc(it.con)}</span>`:''}<button class="use" data-g="${g.key}" data-i="${i}">${SEL[g.key]===i?'In my design ✓':'Use in my design'}</button></div></div>`});
+    h+='</div>'});
+  h+=`<h3 class="sec" id="g-build" style="scroll-margin-top:70px">Build your own entrance</h3><p class="note">Choose one of each. The prompt below updates as you choose. Paste it into an image app with a photo of the entrance attached.</p><div class="bld">`;
+  G.groups.forEach(g=>{h+=`<div><label>${esc(g.title)}</label><select data-g="${g.key}">${g.items.map((it,i)=>`<option value="${i}"${SEL[g.key]===i?' selected':''}>${i+1}. ${esc(it.title)} (${esc(it.code)})</option>`).join('')}</select></div>`});
+  h+=`<div class="prompt" id="bp"></div><div><button class="copy" data-c="bp">Copy prompt</button></div></div>`;
+  $('#main').innerHTML=h;updPrompt();
+}
+function updPrompt(){const G=P.library,w={};G.groups.forEach(g=>{w[g.key]=g.items[SEL[g.key]||0].words});
+  const e=document.getElementById('bp');if(e)e.textContent=G.template.replace(/\{(\w+)\}/g,(m,k)=>w[k]||'')}
+function renderRound(r,focus){
+  mark(r.id);list=[];
+  const def=r.passed?'P':'all';if(!filter)filter=def;
+  let h=`<div class="rhead"><h2>${esc(r.label)}</h2><span class="date">${esc(r.date)} · ${r.count} pictures</span></div><p class="note">${esc(r.blurb)}</p>`;
+  if(r.book)h+=`<div class="links"><a href="${esc(r.book)}">${esc(r.bookLabel||'Open this round’s book')} →</a></div>`;
+  h+=`<div class="filters">${[['P','Passed only',r.passed],['one','One picture per design'],['all','All pictures',r.count]].map(([k,t,c])=>`<button class="f${filter===k?' on':''}" data-f="${k}">${t}${c!=null?`<small>${c}</small>`:''}</button>`).join('')}</div>`;
+  h+=`<div class="legend">${Object.entries(ST).map(([k,t])=>`<span><i class="dot ${k}"></i>${t}</span>`).join('')}</div>`;
+  let any=false;
+  r.sections.forEach(s=>{let sh='';
+    s.designs.forEach(d=>{
+      let ims=d.items.slice().sort((a,b)=>ORDER[a[1]]-ORDER[b[1]]);
+      if(filter==='P')ims=ims.filter(it=>it[1]==='P');
+      if(filter==='one')ims=ims.slice(0,1);
+      if(!ims.length)return;
+      const key=r.id+'/'+d.id,cap=60,more=!SHOWALL[key]&&ims.length>cap;
+      const cells=(more?ims.slice(0,cap):ims).map((it,i)=>{const rec=IX[r.id+'/'+it[3]];const n=push(rec,d.id+' · '+d.name);const [w,hh]=L.dims[it[0]];const hero=i===0&&filter!=='one'&&ims.length>2&&it[1]==='P';
+        return `<button class="pic${hero?' hero':''}" data-n="${n}"><img loading="lazy" decoding="async" src="${thumb(it[0])}" width="${w}" height="${hh}" style="--ar:${w}/${hh}" alt="${esc(d.id+' '+it[2])}"><span class="cap"><span class="dot ${it[1]}" title="${ST[it[1]]}"></span><span>${esc(it[2])}</span></span></button>`}).join('')+(more?`<button class="more" data-more="${esc(key)}">Show all ${ims.length} pictures</button>`:'');
+      const cnt=d.items.reduce((o,it)=>(o[it[1]]=(o[it[1]]||0)+1,o),{});
+      sh+=`<section class="group" id="d-${esc(d.id)}" style="scroll-margin-top:70px"><div class="ghead"><span class="gid">${esc(d.id)}</span><span class="gname">${esc(d.name)}</span>${Object.keys(ST).filter(k=>cnt[k]).map(k=>`<span class="chip">${cnt[k]} ${ST[k].toLowerCase()}</span>`).join('')}</div>${d.note?`<details class="desc"><summary>What this design is</summary>${esc(d.note)}</details>`:''}<div class="grid">${cells}</div></section>`});
+    if(sh){any=true;h+=`<h3 class="sec">${esc(s.title)}</h3>${s.note?`<p class="note">${esc(s.note)}</p>`:''}${sh}`}});
+  if(!any)h+='<p class="empty">No pictures match this filter in this round.</p>';
+  $('#main').innerHTML=h;
+  if(focus){const t=document.getElementById('d-'+focus);if(t)setTimeout(()=>t.scrollIntoView(),0)}
+}
+$('#main').addEventListener('click',e=>{
+  const j=e.target.closest('[data-j]');if(j){e.preventDefault();const t=document.getElementById(j.dataset.j);if(t)t.scrollIntoView({behavior:'smooth'});return}
+  const m=e.target.closest('[data-more]');if(m){SHOWALL[m.dataset.more]=true;const y=scrollY;render();scrollTo(0,y);return}
+  const u=e.target.closest('.use');if(u){SEL[u.dataset.g]=+u.dataset.i;const y=scrollY;renderParts();scrollTo(0,y);return}
+  const cb=e.target.closest('.copy');if(cb){const el=document.getElementById(cb.dataset.c);(navigator.clipboard?navigator.clipboard.writeText(el.textContent):Promise.reject()).then(()=>{cb.textContent='Copied ✓'},()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);cb.textContent='Selected: now copy'});return}
+  const f=e.target.closest('.f');if(f){filter=f.dataset.f;const y=scrollY;render();scrollTo(0,y);return}
+  const p=e.target.closest('.pic');if(p)open(+p.dataset.n)});
+function open(n){idx=n;const {rec,title}=list[n];$('#lbi').src=full(rec.k);$('#lbi').alt=rec.l;$('#lbfull').href=full(rec.k);
+  $('#lbcount').textContent=`${n+1} of ${list.length}`;
+  $('#lbcap').innerHTML=`<b>${esc(title||rec.d.id+' · '+rec.d.name)}</b> · ${esc(rec.r.label)} · ${esc(rec.l)}<br><span class="st">${rec.s==='P'?'✅':rec.s==='N'?'⚠':'•'} ${ST[rec.s]}</span>${rec.n?' · '+esc(rec.n):''}`;
+  $('#lb').classList.add('on');document.body.style.overflow='hidden';
+  const nx=list[n+1];if(nx){const pre=new Image();pre.src=full(nx.rec.k)}}
+function close(){$('#lb').classList.remove('on');document.body.style.overflow='';$('#lbi').src=''}
+function step(d){const n=idx+d;if(n>=0&&n<list.length)open(n)}
+$('#lbclose').onclick=close;$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+$('#lbimg').addEventListener('click',e=>{if(e.target.id==='lbimg')close()});
+document.addEventListener('keydown',e=>{if(!$('#lb').classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')step(-1);if(e.key==='ArrowRight')step(1)});
+let tx=null;$('#lbimg').addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+$('#lbimg').addEventListener('touchend',e=>{if(tx==null)return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>50)step(dx<0?1:-1)},{passive:true});
+$('#main').addEventListener('change',e=>{const t=e.target;if(t.matches('select[data-g]')){SEL[t.dataset.g]=+t.value;document.querySelectorAll(`.use[data-g="${t.dataset.g}"]`).forEach(b=>{const on=+b.dataset.i===SEL[t.dataset.g];b.textContent=on?'In my design ✓':'Use in my design';b.closest('.li').classList.toggle('sel',on)});updPrompt()}});
+let focus=null;
+function render(){if(cur==='parts')return renderParts();if(cur==='picks')return renderPicks();renderRound(L.rounds.find(r=>r.id===cur),focus);focus=null}
+function route(){const [k,d]=decodeURIComponent(location.hash.slice(1)).split('/');const prev=cur;
+  cur=k==='parts'?'parts':(!k||k==='picks')?'picks':L.rounds.some(r=>r.id===k)?k:'picks';
+  if(cur!==prev)filter=null;focus=d||null;render();if(!d)window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);route();
+</script>
 </body>
 </html>
